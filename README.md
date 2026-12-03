@@ -17,7 +17,6 @@ Repository: [sehmaluva/invigilation_system](https://github.com/sehmaluva/invigil
 
 ## Table of contents
 
-- [Group Members](#group-members)
 - [Features](#features)
 - [Tech stack](#tech-stack)
 - [Prerequisites](#prerequisites)
@@ -34,17 +33,6 @@ Repository: [sehmaluva/invigilation_system](https://github.com/sehmaluva/invigil
 - [Project structure](#project-structure)
 - [Contributing](#contributing)
 - [Known limitations](#known-limitations)
-
----
-
-## Group Members
-
-| Name | Reg Number |
-|---|---|
-| **Nigel Kutadzaushe** ([Nijel20](https://github.com/Nijel20)) | B226444A |
-| **Malvin T. Machingura** ([sehmaluva](https://github.com/sehmaluva)) | B226941A |
-| **Tatenda Chingosho** | B221912B |
-| **Venon T. Nyadombo**  | B226715A |
 
 
 ---
